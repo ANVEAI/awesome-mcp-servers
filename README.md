@@ -149,6 +149,8 @@ Code analysis, version control, and development workflows.
 | **[sentry](https://github.com/getsentry/mcp-server)** | Sentry error tracking and monitoring. | `npx sentry-mcp-server` |
 
 ---
+| **[toprank](https://github.com/nowork-studio/toprank)** | Open-source Claude Code plugin for SEO & Google Ads: meta tags, schema markup, keyword bids, CMS pushes. | `pip install toprank` |
+
 
 ## Web & Browser
 
