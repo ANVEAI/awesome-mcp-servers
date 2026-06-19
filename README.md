@@ -176,6 +176,7 @@ AI model access, embeddings, and machine learning operations.
 | **[ollama](https://github.com/ollama/mcp-server)** | Local LLM inference via Ollama. | `npx ollama-mcp-server` |
 | **[pinecone](https://github.com/pinecone-io/mcp-server)** | Pinecone vector database operations. | `npx pinecone-mcp-server` |
 | **[chromadb](https://github.com/chroma-core/mcp-server)** | ChromaDB vector store management. | `npx chromadb-mcp-server` |
+| **[NotFair](https://github.com/nowork-studio/NotFair)** | Open-source Claude Code skills for SEO, Google Ads, and Meta Ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. (~2.9k stars, MIT) | See [repo](https://github.com/nowork-studio/NotFair) |
 
 ---
 
