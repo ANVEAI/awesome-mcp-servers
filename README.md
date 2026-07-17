@@ -172,6 +172,7 @@ AI model access, embeddings, and machine learning operations.
 |--------|-------------|---------|
 | **[openai](https://github.com/openai/mcp-server)** | OpenAI GPT-4, DALL-E, and Whisper access. | `npx openai-mcp-server` |
 | **[anthropic](https://github.com/anthropics/mcp-server)** | Claude API integration. | `npx anthropic-mcp-server` |
+| **[runapi](https://github.com/runapi-ai/mcp)** | RunAPI model catalog, media generation tasks, and LLM access. | `npx -y @runapi.ai/mcp` |
 | **[huggingface](https://github.com/huggingface/mcp-server)** | Hugging Face model inference. | `npx huggingface-mcp-server` |
 | **[ollama](https://github.com/ollama/mcp-server)** | Local LLM inference via Ollama. | `npx ollama-mcp-server` |
 | **[pinecone](https://github.com/pinecone-io/mcp-server)** | Pinecone vector database operations. | `npx pinecone-mcp-server` |
