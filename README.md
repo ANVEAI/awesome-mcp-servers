@@ -7,7 +7,7 @@
 
 > A curated collection of MCP (Model Context Protocol) servers for extending AI assistants with external capabilities.
 
-[MCP](https://modelcontextprotocol.io) is an open protocol that standardizes how applications provide context to LLMs. Think of it like USB-C for AI applications — a universal connector that lets AI assistants interact with external data sources and tools.
+[MCP](https://modelcontextprotocol.io) is an open protocol that standardizes how applications provide context to LLMs. Think of it like USB-C for AI applications - a universal connector that lets AI assistants interact with external data sources and tools.
 
 This list focuses on **production-ready MCP servers** that you can use today with OpenClaw, Claude Desktop, and other MCP-compatible clients.
 
@@ -24,7 +24,7 @@ clawhub install anvevoice
 
 **What it does:**
 - 🤖 Create voice bots that handle customer conversations
-- 🎙️ Natural speech — visitors just talk, no typing
+- 🎙️ Natural speech - visitors just talk, no typing
 - 📊 Deep analytics on visitor sentiment and behavior
 - 🔗 Integrates with any MCP client (OpenClaw, Claude Desktop, etc.)
 
@@ -57,10 +57,10 @@ clawhub install anvevoice
 
 **Model Context Protocol (MCP)** is a protocol developed by Anthropic that enables:
 
-- 🔌 **Universal connectivity** — One protocol for all AI tool integrations
-- 🛡️ **Secure by design** — Built-in permission and sandboxing
-- 🔧 **Easy to build** — Simple JSON-RPC over stdio or HTTP
-- 🌐 **Cross-platform** — Works with any MCP-compatible client
+- 🔌 **Universal connectivity** - One protocol for all AI tool integrations
+- 🛡️ **Secure by design** - Built-in permission and sandboxing
+- 🔧 **Easy to build** - Simple JSON-RPC over stdio or HTTP
+- 🌐 **Cross-platform** - Works with any MCP-compatible client
 
 **Architecture:**
 ```
@@ -156,11 +156,15 @@ Web scraping, browser automation, and content extraction.
 
 | Server | Description | Install |
 |--------|-------------|---------|
-| **[playwright](https://github.com/microsoft/playwright-mcp-server)** | Microsoft Playwright browser automation. | `npx playwright-mcp-server` |
+| **[playwright](https://github.com/microsoft/playwright-mcp)** | Microsoft Playwright browser automation. | `npx @playwright/mcp@latest` |
 | **[selenium](https://github.com/selenium/mcp-server)** | Selenium WebDriver integration. | `npx selenium-mcp-server` |
-| **[apify](https://github.com/apify/mcp-server)** | Apify web scraping platform. | `npx apify-mcp-server` |
+| **[apify](https://github.com/apify/apify-mcp-server)** | Apify web scraping platform. | `npx @apify/actors-mcp-server` |
 | **[scrapy](https://github.com/scrapy/mcp-server)** | Scrapy spider management and execution. | `npx scrapy-mcp-server` |
+| **[Xquik](https://github.com/Xquik-dev/x-twitter-scraper)** | Remote X data workflows through Streamable HTTP discovery and execution tools. | `https://xquik.com/mcp` (OAuth 2.1 or API key) |
 | **[curl](https://github.com/curl/mcp-server)** | HTTP requests with curl functionality. | `npx curl-mcp-server` |
+
+Xquik is an independent third-party service. Not affiliated with X Corp.
+"Twitter" and "X" are trademarks of X Corp.
 
 ---
 
@@ -241,7 +245,7 @@ Speech-to-text, text-to-speech, and voice automation.
 
 | Server | Description | Install |
 |--------|-------------|---------|
-| **[anvevoice](https://clawhub.ai/ANVEAI/anvevoice)** ⭐ | Voice AI assistants for websites — customer support, lead capture, analytics. | `clawhub install anvevoice` |
+| **[anvevoice](https://clawhub.ai/ANVEAI/anvevoice)** ⭐ | Voice AI assistants for websites - customer support, lead capture, analytics. | `clawhub install anvevoice` |
 | **[elevenlabs](https://github.com/elevenlabs/mcp-server)** | ElevenLabs text-to-speech with voice cloning. | `npx elevenlabs-mcp-server` |
 | **[whisper](https://github.com/openai/mcp-server-whisper)** | OpenAI Whisper speech-to-text. | `npx whisper-mcp-server` |
 | **[assemblyai](https://github.com/assemblyai/mcp-server)** | AssemblyAI transcription and analysis. | `npx assemblyai-mcp-server` |
@@ -329,5 +333,5 @@ See [contributing.md](contributing.md) for detailed guidelines.
 
 <p align="center">
   <b>Made with ❤️ by the MCP community</b><br>
-  <sub>Featured project: <a href="https://anvevoice.com">AnveVoice</a> — Voice AI for websites</sub>
+  <sub>Featured project: <a href="https://anvevoice.com">AnveVoice</a> - Voice AI for websites</sub>
 </p>
