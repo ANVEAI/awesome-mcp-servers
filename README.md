@@ -132,6 +132,7 @@ Messaging, email, and team collaboration.
 | **[gmail](https://github.com/google/mcp-server-gmail)** | Gmail sending and search. | `npx gmail-mcp-server` |
 | **[twilio](https://github.com/twilio/mcp-server)** | SMS and voice calls via Twilio. | `npx twilio-mcp-server` |
 | **[zoom](https://github.com/zoom/mcp-server)** | Zoom meeting management. | `npx zoom-mcp-server` |
+| **[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api)** | AI-agent social media planning, review, scheduling, and batch publishing through a hosted MCP server. See the [social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) and [docs](https://app.bulkpublish.com/docs). | `https://mcp.bulkpublish.com/mcp` |
 
 ---
 
