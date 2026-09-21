@@ -191,6 +191,7 @@ Task management, notes, and personal productivity.
 | **[asana](https://github.com/asana/mcp-server)** | Asana project management. | `npx asana-mcp-server` |
 | **[trello](https://github.com/trello/mcp-server)** | Trello board and card operations. | `npx trello-mcp-server` |
 | **[calendar](https://github.com/google/mcp-server-calendar)** | Google Calendar management. | `npx calendar-mcp-server` |
+| [**mindmap-ai**](https://github.com/MindMap-AI/mcp) | Create, edit, organize, style, and export visual mind maps from MCP-compatible AI assistants. | `claude mcp add --transport http mindmapai https://mindmapai.app/mcp` |
 
 ---
 
