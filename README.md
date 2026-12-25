@@ -161,6 +161,7 @@ Web scraping, browser automation, and content extraction.
 | **[apify](https://github.com/apify/mcp-server)** | Apify web scraping platform. | `npx apify-mcp-server` |
 | **[scrapy](https://github.com/scrapy/mcp-server)** | Scrapy spider management and execution. | `npx scrapy-mcp-server` |
 | **[curl](https://github.com/curl/mcp-server)** | HTTP requests with curl functionality. | `npx curl-mcp-server` |
+| **[leadsets](https://github.com/leadsets/leadsets-mcp)** | B2B contact and company data remote MCP server — search 250M+ people & 80M+ companies, enrich records, verify work emails. | `https://mcp.leadsets.ai` |
 
 ---
 
